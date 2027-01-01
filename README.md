@@ -51,6 +51,7 @@ Last updated: 2027-01-01
 | [Show HN: Whispering – Open-source, local-first dictation you can trust](https://news.ycombinator.com/item?id=44942731) | 591 | 152 | 2025-08-18 |
 | [Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS](https://news.ycombinator.com/item?id=47666024) | 467 | 200 | 2026-04-06 |
 | [Handy – Free open source speech-to-text app](https://news.ycombinator.com/item?id=46628397) | 247 | 110 | 2026-01-15 |
+| [TinyASR Voice Typer](https://github.com/ahmadszayan/tinyasr-voice-typer) | Linux, macOS, Windows | Local | TinyASR | 100% offline, CPU-only floating voice-typing studio supporting 74 languages (including English and Bengali code-switching) with global hotkeys, voice macros, and a browser extension. |
 | [Transcribro: On-device Accurate Speech-to-text](https://news.ycombinator.com/item?id=40997850) | 165 | 60 | 2024-07-18 |
 | [Show HN: Yap – OSS on-device voice dictation for macOS with no model to download](https://news.ycombinator.com/item?id=49073834) | 104 | 44 | 2026-07-27 |
 
